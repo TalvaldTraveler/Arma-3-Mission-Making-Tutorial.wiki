@@ -14,4 +14,4 @@ To get a hound to spawn into a mission and follow a unit, just past this code in
 `}; `
 `};`
 
-To place down a unit with a dog under a mission, you need to create a unit in eden, and place this code inside it init-field. Then just save the unit as a composition, now you can spawn this composition and when its spawn, the dog going to spawn no with the code.
+To place a unit with a dog under a mission as Zeus, you need to create a unit in Eden and insert this code into its initialization field. Then, save the unit as a composition. Now, you can spawn this composition, and when it spawns, the dog will also spawn with the code
