@@ -1,6 +1,7 @@
 This quick guide will introduce you to the different variables and scripts who let you enable the function in this addon.
 
 To enable the built in mod, no gps under water, create an initPlayerLocal.sqf-file inside your mission folder, if you don't have one already and add this line:
+
 `[{(eyePos player select 2) < -0.5}, {call NGUW_fnc_blockingSignals;}] call CBA_fnc_waitUntilAndExecute;`
 
 You can block/Jam a players GPS, UAV and Artillery Computer through three different variables, "TMAST_GPSjammed", "TMAST_GPSshadow" and "TMAST_GPSscintillation".
