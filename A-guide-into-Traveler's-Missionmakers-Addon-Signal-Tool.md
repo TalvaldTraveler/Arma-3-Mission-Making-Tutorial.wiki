@@ -62,13 +62,23 @@ Example: If you want to hide the GPS screen for some reason, but let the players
 
 
 For how the GPS draw its priorities:
+
 Are the player under water (If you have activated the No GPS Under Water Mod)
+
 Are the player/UAV Jammed.
+
 Are the player/UAV Blocked because Signal Shadow.
+
 Are the player/UAV Blocked because Scintillation.
+
 Should the GPS screen be hidden?
+
 Are the player/UAV GPS position shifted because multipathing from Signal Shadow.
+
 Are the player/UAV GPS position shifted because multipathing from Scintillation.
+
 Are the player/UAV GPS position shifted because targeted spoofing from hacking.
+
 Are the player/UAV GPS position shifted because shifted spoofing from hacking.
+
 Nothing above? Run normally.
